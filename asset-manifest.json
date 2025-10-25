@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hng-ticketapp-react/static/css/main.7b059405.css",
+    "main.js": "/hng-ticketapp-react/static/js/main.8f91c86d.js",
+    "static/js/453.4b0b1ac9.chunk.js": "/hng-ticketapp-react/static/js/453.4b0b1ac9.chunk.js",
+    "index.html": "/hng-ticketapp-react/index.html",
+    "main.7b059405.css.map": "/hng-ticketapp-react/static/css/main.7b059405.css.map",
+    "main.8f91c86d.js.map": "/hng-ticketapp-react/static/js/main.8f91c86d.js.map",
+    "453.4b0b1ac9.chunk.js.map": "/hng-ticketapp-react/static/js/453.4b0b1ac9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b059405.css",
+    "static/js/main.8f91c86d.js"
+  ]
+}
